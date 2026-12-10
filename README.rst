@@ -44,7 +44,7 @@ and we talk about how they differ in their approch to lightcone generation.
 
 Citing diffhalos
 ----------------
-Citation information for the paper can be found at `this ADS link <https://ui.adsabs.harvard.edu/abs/2026arXiv260710419Z/abstract>`_, 
+Citation information for `the Diffhalos paper <https://arxiv.org/abs/2607.10419>`_ can be found at `this ADS link <https://ui.adsabs.harvard.edu/abs/2026arXiv260710419Z/abstract>`_, 
 copied below for convenience::
 
     @ARTICLE{2026arXiv260710419Z,
